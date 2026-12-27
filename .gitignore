@@ -1,0 +1,9 @@
+*.o
+*_test
+*.so
+*.so.*
+*.pc
+*.png
+*.csv
+Doxyfile
+dox/
