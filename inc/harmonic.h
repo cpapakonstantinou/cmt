@@ -1,5 +1,5 @@
-#ifndef __HARMONIC_H__
-#define __HARMONIC_H__
+#ifndef __CMT_HARMONIC_H__
+#define __CMT_HARMONIC_H__
 
 /**
  * \brief Second and third harmonic of a guided slab mode.
@@ -110,4 +110,4 @@ namespace cmt
 	};
 }//namespace cmt
 
-#endif //__HARMONIC_H__
+#endif //__CMT_HARMONIC_H__
